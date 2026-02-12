@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volt Botanica</title>
+    <style>
+        /* Add all your CSS styles here */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 10px;
+        }
+        .game-container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="game-container">
+        <h1>Welcome to Volt Botanica!</h1>
+        <button id="startGame">Start Game</button>
+        <div id="gameArea" style="display:none">
+            <!-- Game HTML content goes here -->
+            <p>Game is running...</p>
+            <button id="endGame">End Game</button>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript logic for the game
+        document.getElementById('startGame').addEventListener('click', function() {
+            document.getElementById('gameArea').style.display = 'block';
+            this.style.display = 'none';
+        });
+
+        document.getElementById('endGame').addEventListener('click', function() {
+            document.getElementById('gameArea').style.display = 'none';
+            document.getElementById('startGame').style.display = 'block';
+        });
+
+        // Other game functionality... 
+    </script>
+</body>
+</html>
